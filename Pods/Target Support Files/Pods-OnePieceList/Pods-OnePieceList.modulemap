@@ -1,0 +1,6 @@
+framework module Pods_OnePieceList {
+  umbrella header "Pods-OnePieceList-umbrella.h"
+
+  export *
+  module * { export * }
+}
